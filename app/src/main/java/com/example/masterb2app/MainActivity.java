@@ -58,6 +58,7 @@ public class MainActivity extends AppCompatActivity {
                 }
 
                 else{
+                    //112                  // name                      //demo@gmail.com            9898969697                demo123
                     String checkUser = "SELECT * FROM user WHERE email = '"+email_text+"' AND password = '"+password_text+"'"; //email aur password same row
                     Cursor cursor = db.rawQuery(checkUser, null);
                     if(cursor.getCount()>0){

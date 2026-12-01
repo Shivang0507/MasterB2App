@@ -6,76 +6,64 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".DashboardActivity"
-    android:orientation="vertical">
+    android:orientation="vertical"
+    android:gravity="center">
 
     <TextView
+        style="@style/textviewCenter"
         android:id="@+id/dashboard_welcome"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
         android:text="Welcome user"
-        android:gravity="center"
         android:textSize="30dp"
         android:textStyle="bold"
         android:textColor="#1F41BB"
-        android:layout_marginTop="80dp"
         android:layout_marginBottom="30dp"/>
 
     <Button
+        style="@style/button"
         android:id="@+id/dashboard_delete"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="DELETE PRFOLE"
+        android:text="DELETE PROFILE"
         android:textSize="20dp"
         android:layout_marginTop="50dp"
-        android:layout_marginHorizontal="20dp"
         android:padding="10dp"
         android:background="@drawable/custom_button"
         app:backgroundTint="@null"/>
     <Button
+        style="@style/button"
         android:id="@+id/dashboard_logout"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
         android:text="LOGOUT"
         android:textSize="20dp"
         android:layout_marginTop="50dp"
-        android:layout_marginHorizontal="20dp"
         android:padding="10dp"
         android:background="@drawable/custom_button"
         app:backgroundTint="@null"/>
 
     <Button
+        style="@style/button"
         android:id="@+id/dashboard_profile"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
         android:text="PROFILE"
         android:textSize="20dp"
         android:layout_marginTop="50dp"
-        android:layout_marginHorizontal="20dp"
         android:padding="10dp"
         android:background="@drawable/custom_button"
         app:backgroundTint="@null"/>
 
 
     <Button
+        style="@style/button"
         android:id="@+id/dashboard_category"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
         android:text="CATEGORY"
         android:textSize="20dp"
         android:layout_marginTop="50dp"
-        android:layout_marginHorizontal="20dp"
         android:padding="10dp"
         android:background="@drawable/custom_button"
         app:backgroundTint="@null"/>
 
     <Button
+        style="@style/button"
         android:id="@+id/dashboard_wishlist"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
         android:text="WISHLIST"
         android:textSize="20dp"
         android:layout_marginTop="50dp"
-        android:layout_marginHorizontal="20dp"
         android:padding="10dp"
         android:background="@drawable/custom_button"
         app:backgroundTint="@null"/>

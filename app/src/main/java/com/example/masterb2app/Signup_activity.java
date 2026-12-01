@@ -101,6 +101,7 @@ public class Signup_activity extends AppCompatActivity {
             }
 
             else{
+                   //112                  // name                      //demo@gmail.com            9898969697                password
                 String checkUser = "SELECT * FROM user WHERE email = '"+email_text+"' OR contact = '"+number_text+"'";
                 Cursor cursor = db.rawQuery(checkUser, null);
                 // cursor > 0 -> user exists, 0 -> user not exists

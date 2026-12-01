@@ -6,12 +6,11 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    tools:context=".Signup_activity">
+    tools:context=".Signup_activity"
+    android:gravity="center">
 
     <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center"
+        style="@style/textviewCenter"
         android:layout_marginTop="100dp"
         android:text="Create Account"
         android:textColor="#1F41BB"
@@ -19,9 +18,7 @@
         android:textStyle="bold" />
 
     <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center"
+        style="@style/textviewCenter"
         android:gravity="center"
         android:layout_marginTop="40dp"
         android:text="Create an account to continue\n using our app"
@@ -31,10 +28,9 @@
         />
 
     <EditText
+        style="@style/edittext"
         android:inputType="textPersonName"
         android:id="@+id/name_signup"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
         android:layout_marginHorizontal="20dp"
         android:layout_marginTop="20dp"
         android:background="@drawable/custom_edittext"
@@ -46,9 +42,8 @@
     <EditText
         android:inputType="textEmailAddress"
         android:id="@+id/email_signup"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
         android:padding="20dp"
+        style="@style/edittext"
         android:layout_marginTop="10dp"
         android:layout_marginHorizontal="20dp"
         android:hint="Email"
@@ -61,8 +56,7 @@
     <EditText
         android:inputType="number"
         android:id="@+id/number_signup"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        style="@style/edittext"
         android:padding="20dp"
         android:layout_marginTop="10dp"
         android:layout_marginHorizontal="20dp"
@@ -75,8 +69,7 @@
     <EditText
         android:inputType="textPassword"
         android:id="@+id/password_signup"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        style="@style/edittext"
         android:padding="20dp"
         android:layout_marginTop="10dp"
         android:layout_marginHorizontal="20dp"
@@ -89,8 +82,7 @@
     <EditText
         android:inputType="textPassword"
         android:id="@+id/confirm_password_signup"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        style="@style/edittext"
         android:padding="20dp"
         android:layout_marginTop="10dp"
         android:layout_marginHorizontal="20dp"
@@ -104,21 +96,18 @@
 
     <Button
         android:id="@+id/signup_button"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
         android:text="Sign Up"
         android:textSize="20dp"
         android:textStyle="bold"
         android:layout_marginTop="10dp"
-        android:layout_marginHorizontal="20dp"
+        style="@style/button"
         app:backgroundTint="@null"
         android:background="@drawable/custom_button"
         />
 
     <TextView
         android:id="@+id/login_signup"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        style="@style/textviewBottom"
         android:layout_margin="10dp"
         android:gravity="center"
         android:text="Already have account ? Login"
