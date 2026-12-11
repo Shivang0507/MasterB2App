@@ -79,3 +79,8 @@ public class ProfileActivity extends AppCompatActivity {
 
     }
 }
+
+
+// Figure out and write update query to update in database
+// toast message
+// update in sharedprefs.
