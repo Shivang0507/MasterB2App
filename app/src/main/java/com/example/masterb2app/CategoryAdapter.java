@@ -1,6 +1,8 @@
 package com.example.masterb2app;
 
 import android.content.Context;
+import android.content.Intent;
+import android.content.SharedPreferences;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -16,6 +18,8 @@ public class CategoryAdapter extends RecyclerView.Adapter<CategoryAdapter.ViewHo
     Context context;
 //    int[] idArray, imageArray;
     String[] nameArray;
+    SharedPreferences sp;
+
 
     ArrayList<CategoryList> arrayList;
 
@@ -30,7 +34,7 @@ public class CategoryAdapter extends RecyclerView.Adapter<CategoryAdapter.ViewHo
     public CategoryAdapter(Context context, ArrayList<CategoryList> arrayList) {
         this.context = context;
         this.arrayList = arrayList;
-
+        sp = context.getSharedPreferences(ConstantSp.PREF, Context.MODE_PRIVATE);
 
     }
 
@@ -55,6 +59,15 @@ public class CategoryAdapter extends RecyclerView.Adapter<CategoryAdapter.ViewHo
     public void onBindViewHolder(@NonNull CategoryAdapter.ViewHolder holder, int position) {
         holder.image.setImageResource(arrayList.get(position).getImage());
         holder.name.setText(arrayList.get(position).getName());
+
+        holder.itemView.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                sp.edit().putInt(ConstantSp.CATEGORY_ID, arrayList.get(position).getId()).apply();
+                Intent intent = new Intent(context, SubCategoryActivity.class);
+                context.startActivity(intent);
+            }
+        });
 
     }
 
